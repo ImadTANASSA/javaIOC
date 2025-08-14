@@ -1,0 +1,2 @@
+net.imad.ext.DaoImplV2
+net.imad.metier.MetierImpl
